@@ -1,6 +1,6 @@
 # Arca Intelligence research
 
-Two research preprints by **Minsung Park**, Arca Intelligence. Published here on December 27, 2026. Neither paper has undergone peer review. Both describe the author's contributions and the use of AI in study design, experiments, analysis, verification and writing.
+Three research preprints by **Minsung Park**, Arca Intelligence, published here on December 27, 2026. None has undergone peer review. Each paper describes the author's contributions and the use of AI in study design, experiments, analysis, verification and writing.
 
 ## [Scoring Models Against Answer Keys They Helped to Make](answer-keys.pdf)
 
@@ -22,8 +22,22 @@ The tasks were short and the update came at a fixed point. These counts do not e
 
 [Read the paper (PDF, 9 pages)](coding-agents.pdf) · [Download](https://raw.githubusercontent.com/heyarca/research-papers/main/coding-agents.pdf)
 
-## Citation
+## [Loudness Is Not Enough: What Worn Recorders Still Give Away When They Record Less](worn-recorders.pdf)
+
+How much of a bystander's speech can a recorder still transcribe if it opens only when it detects the wearer's voice? Can loudness readings alone reveal who wore the microphone?
+
+In excerpts from 18 dinner parties involving 10 groups of friends, a speech recogniser without a filter transcribed 74.3% of the words other people spoke when nobody else was talking. With a voice filter calibrated on meetings, that fell to 4.8%. The filter also blocked 9% of the wearer's words that the recogniser could otherwise capture. Tuning the filter on other dinner groups to limit that loss to 1% raised the bystander transcription rate to 26.4%.
+
+In a separate test on 213 meeting recordings from one room, a classifier used loudness alone to identify the wearer among the people present. With labelled examples from the same type of microphone, its accuracy averaged 55% across 16 people, compared with 31% by chance.
+
+The study used public recordings of meetings and dinners. The dinner guests wore in-ear microphones. The study did not test an Arca device, a ring or a pendant.
+
+[Read the paper (PDF, 41 pages)](worn-recorders.pdf) · [Download](https://raw.githubusercontent.com/heyarca/research-papers/main/worn-recorders.pdf)
+
+## Citations
 
 Park, M. (2026). *Scoring Models Against Answer Keys They Helped to Make*. Arca Intelligence. [Preprint](https://github.com/heyarca/research-papers/blob/main/answer-keys.pdf).
 
 Park, M. (2026). *When Do Coding Agents Notice That a Shared Decision Has Changed?* Arca Intelligence. [Preprint](https://github.com/heyarca/research-papers/blob/main/coding-agents.pdf).
+
+Park, M. (2026). *Loudness Is Not Enough: What Worn Recorders Still Give Away When They Record Less*. Arca Intelligence. [Preprint](https://github.com/heyarca/research-papers/blob/main/worn-recorders.pdf).
